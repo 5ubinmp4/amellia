@@ -1,0 +1,35 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.209",
+        "android": "2.209"
+    },
+    "version": "1.0.0",
+    "name": "Amellia",
+    "developer": "5ubinmp4",
+    "description": "A frame-perfect macro bot for Geometry Dash 2.209. Record and play back gameplay macros with precise timing. Inspired by xdbot.",
+    "id": "5ubinmp4.amellia",
+    "settings": {
+        "show-status": {
+            "name": "Show Status Display",
+            "description": "Show the frame counter and mode indicator during gameplay.",
+            "type": "bool",
+            "default": true
+        },
+        "auto-restart": {
+            "name": "Auto-Restart on Death",
+            "description": "When playing back a macro, automatically restart the level if the player dies.",
+            "type": "bool",
+            "default": true
+        },
+        "status-scale": {
+            "name": "Status Display Scale",
+            "description": "Size of the on-screen status text.",
+            "type": "float",
+            "default": 0.7,
+            "min": 0.3,
+            "max": 2.0,
+            "step": 0.1
+        }
+    }
+}
